@@ -5,12 +5,17 @@ _Powered by [Hexo](https://hexo.io) and [GitHub Pages](https://pages.github.com/
 - **Theme:** [Pandollo](https://github.com/lyndonoc/hexo-theme-pandollo)
 
 
+```
+npm install
+```
+
+
 ## Documentation
 
 Generate new post:
 
 ```
-hexo new post <2023-01-30>
+hexo new post "2026-11-01"
 ```
 
 Then start the server:
